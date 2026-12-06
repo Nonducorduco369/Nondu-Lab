@@ -8,6 +8,10 @@ Nondu Labs is a hands-on development workspace focused on learning by building, 
 
 ## Projects
 
+- [Project Seed](projects/project-seed/README.md) — offline-first personal AI assistant.
+- [JARVIS](projects/jarvis/README.md) — separate voice-enabled assistant project.
+- [Local LLM Experiments in Kali Linux](projects/kali-local-llm/README.md) — terminal-based local AI experiments.
+
 ### Project Seed
 **An offline-first personal AI assistant**
 
